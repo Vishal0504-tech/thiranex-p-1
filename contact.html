@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Get in touch with Vishal VR. Submit a secure message regarding your web development or software engineering needs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.com/Vishal0504-tech">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Vishal0504-tech">
+  <meta property="og:title" content="Contact | Vishal VR - Full-Stack Developer Portfolio">
+  <meta property="og:description"
+    content="Get in touch with Vishal VR. Submit a message regarding frontend, backend, or machine learning projects.">
+  <meta property="og:image" content="https://github.com/Vishal0504-tech">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact | Vishal VR - Full-Stack Developer Portfolio">
+  <meta name="twitter:description" content="Get in touch with Vishal VR. Submit a secure message.">
+  <meta name="twitter:image" content="https://github.com/Vishal0504-tech">
+
+  <title>Contact | Vishal VR - Full-Stack Developer Portfolio</title>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Skip-to-content link (Keyboard Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Vishal VR Home Page">
+        <span>&lt;</span>Vishal.VR<span>/&gt;</span>
+      </a>
+
+      <!-- Primary Accessible Navigation -->
+      <nav class="site-nav" aria-label="Primary Navigation" id="primary-navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Accessible Mobile Menu Toggle -->
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation"
+        aria-label="Toggle Navigation Menu">
+        <svg class="menu-icon-open" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="menu-icon-close sr-only" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+
+        <!-- Left Side: Contact Information -->
+        <div class="contact-info">
+          <h1 id="contact-heading">Get in Touch</h1>
+          <p style="font-size: 1.15rem;">
+            Whether you want to discuss a new web project, need a backend solution, or want to integrate
+            an intelligent machine learning model, drop me a message.
+          </p>
+
+          <ul class="contact-details">
+            <li class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <div class="contact-detail-value">
+                  <a href="mailto:visha7200l@gmail.com">visha7200l@gmail.com</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="contact-detail-item">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Location</div>
+                <div class="contact-detail-value">Chennai, Tamil Nadu, India (Remote Friendly)</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right Side: Accessible Form Card -->
+        <div class="card contact-form-card">
+          <!-- Live region for announcing overall form success/error state to screen readers -->
+          <div id="form-alert" class="form-status" aria-live="polite" role="status"></div>
+
+          <form id="contact-form" novalidate>
+            <input type="hidden" name="access_key" value="0531752d-c0bf-4055-a4b6-9e2172dfacb6">
+            <p id="form-instructions" style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+              Fields marked with <span class="form-required" aria-hidden="true">*</span> are required.
+            </p>
+
+            <!-- Name Input -->
+            <div class="form-group">
+              <label for="name" class="form-label">
+                Full Name
+                <span class="form-required" aria-hidden="true">*</span>
+                <span class="sr-only">(required)</span>
+              </label>
+              <input type="text" id="name" name="name" class="form-input" autocomplete="name" required
+                aria-required="true" aria-describedby="name-error">
+              <div id="name-error" class="form-error-msg" style="display: none;" aria-live="polite"></div>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+              <label for="email" class="form-label">
+                Email Address
+                <span class="form-required" aria-hidden="true">*</span>
+                <span class="sr-only">(required)</span>
+              </label>
+              <input type="email" id="email" name="email" class="form-input" autocomplete="email" required
+                aria-required="true" aria-describedby="email-error">
+              <div id="email-error" class="form-error-msg" style="display: none;" aria-live="polite"></div>
+            </div>
+
+            <!-- Subject Input -->
+            <div class="form-group">
+              <label for="subject" class="form-label">
+                Subject
+                <span class="form-required" aria-hidden="true">*</span>
+                <span class="sr-only">(required)</span>
+              </label>
+              <input type="text" id="subject" name="subject" class="form-input" required aria-required="true"
+                aria-describedby="subject-error">
+              <div id="subject-error" class="form-error-msg" style="display: none;" aria-live="polite"></div>
+            </div>
+
+            <!-- Message Input -->
+            <div class="form-group">
+              <label for="message" class="form-label">
+                Message
+                <span class="form-required" aria-hidden="true">*</span>
+                <span class="sr-only">(required)</span>
+              </label>
+              <textarea id="message" name="message" rows="5" class="form-textarea" required aria-required="true"
+                aria-describedby="message-hint message-error"></textarea>
+              <div id="message-hint" class="form-hint">Must be at least 15 characters long.</div>
+              <div id="message-error" class="form-error-msg" style="display: none;" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/Vishal0504-tech" target="_blank" rel="noopener"
+          aria-label="Vishal VR GitHub Profile (opens in new tab)">
+          <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+              clip-rule="evenodd" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vishal-vr-8893962a6" target="_blank" rel="noopener"
+          aria-label="Vishal VR LinkedIn Profile (opens in new tab)">
+          <svg aria-hidden="true" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd"
+              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+              clip-rule="evenodd" />
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 Vishal VR. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+  <!-- Form Validation JS -->
+  <script src="js/contact.js"></script>
+</body>
+
+</html>
